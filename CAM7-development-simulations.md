@@ -1,4 +1,3 @@
-# CAM tags 
 
 # Vertical resolution simulations
 
