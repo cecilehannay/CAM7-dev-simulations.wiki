@@ -1,4 +1,6 @@
-# Welcome to the CAM7-dev-simulations wiki!
+# CAM tags 
+
+# Vertical resolution simulations
 
 ## L58 grid
 
